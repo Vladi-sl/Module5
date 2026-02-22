@@ -1,0 +1,4 @@
+volume=75
+mode=production
+autosave=true
+language=ru
